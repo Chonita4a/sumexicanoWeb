@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Política de privacidad - SuMexicano</title>
+	<meta name="description" content="Política de privacidad de la app SuMexicano, de SuMexicano SpA: qué datos recogemos, cómo los usamos y tus derechos.">
+	<link rel="shortcut icon" href="./assets/img/sumexicano/0.png">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+	<nav class="navbar-custom">
+		<div
+			style="max-width:1200px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between">
+			<a href="index.html" class="navbar-brand">
+				<img src="./assets/img/sumexicano/0.png" alt="SuMexicano">
+				<span>SuMexicano</span>
+			</a>
+			<ul class="nav-links" id="navLinks">
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="sumexicano.html">SuMexicano</a></li>
+				<li><a href="sumexicano-rush.html">SuMexicano Rush</a></li>
+			</ul>
+			<div style="display:flex;align-items:center;gap:1rem">
+				<button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
+			</div>
+		</div>
+	</nav>
+
+	<main class="legal">
+		<h1>Política de privacidad</h1>
+		<p class="legal-updated">Última actualización: 26 de noviembre de 2026</p>
+		<p>Esta política explica qué datos trata la app <strong>SuMexicano</strong>, un juego de mesa mexicano para fiestas, y cómo los protegemos.</p>
+
+		<h2>1. Responsable</h2>
+		<p><strong>SuMexicano SpA</strong> (Chile). Contacto: <a href="mailto:contacto@sumexicano.cl">contacto@sumexicano.cl</a>.</p>
+
+		<h2>2. Datos de tu cuenta</h2>
+		<p>Al crear una cuenta recogemos:</p>
+		<ul>
+			<li>Correo electrónico</li>
+			<li>Nombre de usuario</li>
+			<li>Avatar, fondo y tema elegidos</li>
+			<li>Fecha de creación de la cuenta</li>
+		</ul>
+		<p>Estos datos se almacenan en Firebase (Google Cloud), usando los servicios Authentication y Firestore.</p>
+
+		<h2>3. Métodos de acceso</h2>
+		<ul>
+			<li>Correo y contraseña</li>
+			<li>Google (Sign in with Google)</li>
+			<li>Apple (Sign in with Apple, solo en iOS). Con Apple puedes ocultar tu correo real.</li>
+		</ul>
+
+		<h2>4. Datos que se guardan solo en tu dispositivo</h2>
+		<p>Estos datos <strong>no se envían a ningún servidor</strong>:</p>
+		<ul>
+			<li>Historial de partidas</li>
+			<li>Estadísticas</li>
+			<li>Fotos de grupo (tomadas con la cámara o elegidas de la galería, opcionales)</li>
+		</ul>
+
+		<h2>5. Permisos</h2>
+		<ul>
+			<li><strong>Cámara:</strong> para escanear el código QR de la caja del juego y tomar fotos de grupo.</li>
+			<li><strong>Galería:</strong> para elegir una foto.</li>
+		</ul>
+		<p>Solo se usan cuando tú lo pides.</p>
+
+		<h2>6. Lo que no hacemos</h2>
+		<ul>
+			<li>No vendemos datos personales.</li>
+			<li>No mostramos publicidad.</li>
+			<li>No usamos rastreo con fines publicitarios.</li>
+		</ul>
+
+		<h2>7. Mayores de edad</h2>
+		<p>La app incluye una verificación de edad y está dirigida a mayores de 18 años. No está dirigida a menores de edad.</p>
+
+		<h2>8. Tus derechos</h2>
+		<p>Puedes acceder, corregir y eliminar tus datos. Para ejercer estos derechos, escribe a <a href="mailto:contacto@sumexicano.cl">contacto@sumexicano.cl</a>. Para eliminar tu cuenta, sigue los pasos en <a href="eliminar-cuenta.html">Eliminar cuenta</a>.</p>
+
+		<h2>9. Terceros</h2>
+		<p>Usamos servicios de terceros que tratan datos según sus propias políticas:</p>
+		<ul>
+			<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase</a></li>
+			<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Sign-In</a></li>
+			<li><a href="https://www.apple.com/legal/privacy/es-la/" target="_blank" rel="noopener">Apple Sign-In</a></li>
+		</ul>
+
+		<h2>10. Cambios a esta política</h2>
+		<p>Si hacemos cambios importantes, lo avisaremos en la app o en esta página, y actualizaremos la fecha de última actualización.</p>
+	</main>
+
+	<footer class="footer-custom">
+		<div class="footer-inner">
+			<div class="footer-brand">
+				<img src="./assets/img/sumexicano/0.png" alt="SuMexicano">
+			</div>
+			<div class="footer-links">
+				<a href="index.html">Inicio</a>
+				<a href="sumexicano.html">SuMexicano</a>
+				<a href="sumexicano-rush.html">SuMexicano Rush</a>
+				<a href="privacidad.html">Política de privacidad</a>
+				<a href="eliminar-cuenta.html">Eliminar cuenta</a>
+				<a href="https://www.instagram.com/su.mexicano/" target="_blank" rel="noopener">Instagram</a>
+			</div>
+			<p class="footer-copy">&copy; 2026 SuMexicano SpA. Todos los derechos reservados.</p>
+		</div>
+	</footer>
+
+	<script>
+		document.getElementById('menuToggle').addEventListener('click', function () {
+			document.getElementById('navLinks').classList.toggle('open');
+		});
+	</script>
+</body>
+
+</html>
