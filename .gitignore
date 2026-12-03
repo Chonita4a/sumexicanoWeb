@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores / IDEs (cachés y configuración local)
+.idea/
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+
+# Dependencias y cachés de herramientas
+node_modules/
+.cache/
+.parcel-cache/
+.sass-cache/
+*.log
+npm-debug.log*
+
+# Archivos temporales
+*.tmp
+*.bak
